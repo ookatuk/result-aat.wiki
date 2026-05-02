@@ -1,6 +1,10 @@
 > [!TIP]
 > I'd generally appreciate any suggestions.
 
+> [!important]
+> Unless explicitly stated as a dependency, it is basically supported even if it's `alloc`.
+> Please let me know if I've missed anything.
+
 # stable/nightly
 ## `std`
 Exclusive feature: `core_error-support`
