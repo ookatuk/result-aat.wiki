@@ -4,7 +4,10 @@
 > [!important]
 > Unless explicitly stated as a dependency, it is basically supported even if it's `alloc`.
 > Please let me know if I've missed anything.
->
+
+> [!WARN]
+> This document includes prompt engineering for AI at the end.
+> 
 > Also, please be aware that when I had an AI read it, the AI's hallucination was terrible.
 > 
 > In particular, it often applies things that the document says "if" to other cases (and unrelated sections), so I recommend not trusting it.
