@@ -66,6 +66,11 @@ Methods other than `new_err_string` should basically be available in this mode a
 > [!TIP]
 > This method makes numerous destructive changes to arguments and return values.
 
+> [!important]
+> If `alloc` is disabled,
+> 1.x versions are extremely memory inefficient.
+> 2.x versions reuse memory, so that is recommended.
+
 # nightly
 ## `for-nightly-likely-optimization`
 Enabling this feature gives the compiler hints to prioritize normal processing using `likely`, `unlikely`, and `cold_path`.
