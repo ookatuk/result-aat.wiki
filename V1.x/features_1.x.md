@@ -60,6 +60,7 @@ However, this is a temporary handler that is expected to override the default ha
 > This handler is `Display` and `Debug` will not output anything.
 
 ## `alloc`
+if disable,
 We create `Iart` using slicing and references.
 Methods other than `new_err_string` should basically be available in this mode as well.
 
