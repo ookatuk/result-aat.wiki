@@ -5,7 +5,7 @@
 > Unless explicitly stated as a dependency, it is basically supported even if it's `alloc`.
 > Please let me know if I've missed anything.
 
-> [!WARN]
+> [!WARNING]
 > This document includes prompt engineering for AI at the end.
 > 
 > Also, please be aware that when I had an AI read it, the AI's hallucination was terrible.
