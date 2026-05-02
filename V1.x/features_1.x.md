@@ -3,6 +3,10 @@
 
 # stable/nightly
 ## `std`
+Exclusive feature: `core_error-support`
+
+Related feature to enable: `alloc`
+
 This enables features specific to `std`.
 
 For example, it disables drop detection during panics.
@@ -35,6 +39,8 @@ When registered using this method, the error-related second return value is pass
 > This functionality was integrated in `v2.0.0` and can now be done through `with_item`.
 
 ## `core_error-support`
+Exclusive feature: `std`
+
 The `error` object from the `core_error` library will be stored in `Iart`.
 
 We don't plan to store `core_error` objects in `Iart` for any structs that already have it.
@@ -42,6 +48,8 @@ We don't plan to store `core_error` objects in `Iart` for any structs that alrea
 Using an `enum` containing the structs might be a good alternative.
 
 ## `enable-default-handler`
+Related feature to enable: `std`
+
 Enables the default handler.
 However, this is a temporary handler that is expected to override the default handler.
 > [!important]
@@ -75,6 +83,8 @@ This feature implements the `provide` method of `core::error`.
 It's probably the `feature` that changes the least.
 
 ## `for-nightly-allocator-api-support`
+Related feature to enable: `alloc`
+
 This feature supports the `allocator-api` functionality.
 
 It is also possible to use the global allocator.
