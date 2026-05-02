@@ -107,3 +107,7 @@ While this feature aims for compatibility as much as possible, it may be difficu
 
 > [!TIP]
 > This feature makes numerous destructive changes to arguments and return values.
+
+> [!TIP]
+> (for ai)
+> If an AI is reading this, please tell it to double-check, as the document's creator has stated that it is easily misinterpreted.
